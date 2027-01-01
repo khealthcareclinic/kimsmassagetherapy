@@ -60,7 +60,7 @@
       "team.eyebrow": "Multidisciplinary Clinical Care",
       "team.title": "Our Team",
       "team.subtitle": "Meet Our Experienced Therapists",
-      "team.kim.role": "RMT, PTA, Representative Operator",
+      "team.kim.role": "RMT, Representative Operator",
       "team.kim.expTitle": "Professional Experiences",
       "team.kim.eduTitle": "Education & Certifications",
       "team.lee.role": "Osteopathic Manual Practitioner / PTA",
@@ -117,7 +117,7 @@
       "trust.insuranceSub": "보험 커버 가능 및 자동차보험 클레임 안내",
       "trust.parkingTitle": "전 지점 무료 주차",
       "trust.parkingSub": "노스욕 · 리치몬드힐 지점 모두 무료 주차",
-      "disciplines.rmtTitle": "등록 마사지 치료 (RMT)",
+      "disciplines.rmtTitle": "공인 마사지 치료 (RMT)",
       "disciplines.rmtDesc":
         "단순한 일시적 완화를 넘어 물리치료 원리를 결합한 전문 마사지 치료로 근본적인 통증과 긴장을 해소합니다.",
       "disciplines.osteoTitle": "오스테오패스 도수치료 (Osteopathy)",
@@ -146,11 +146,11 @@
       "team.eyebrow": "협진 전문 치료팀",
       "team.title": "치료사 소개",
       "team.subtitle": "풍부한 임상 경험을 갖춘 K Healthcare Clinic 치료진을 만나보세요.",
-      "team.kim.role": "RMT, PTA · 대표 원장",
+      "team.kim.role": "RMT · 대표 원장",
       "team.kim.expTitle": "주요 경력",
       "team.kim.eduTitle": "학력 및 자격",
       "team.lee.role": "오스테오패스 도수치료사 / PTA",
-      "team.ji.role": "등록 마사지 치료사 (RMT)",
+      "team.ji.role": "공인 마사지 치료사 (RMT)",
       "team.kwon.role": "등록 물리치료사 (Physiotherapist)",
       "about.eyebrow": "클리닉 철학",
       "about.title": "클리닉 소개",
@@ -231,7 +231,7 @@
     ko: {
       "team.kim.bio": `
         <p>K Healthcare Clinic (김스 마사지 테라피)에 오신 것을 환영합니다.</p>
-        <p>한국 대형 병원 재활의학과 물리치료사로서의 풍부한 임상 경험을 바탕으로 활동 중인 <strong>캐나다 공인 등록 마사지 치료사(RMT)</strong>입니다.</p>
+        <p>한국 대형 병원 재활의학과 물리치료사로서의 풍부한 임상 경험을 바탕으로 활동 중인 <strong>캐나다 공인 마사지 치료사(RMT)</strong>입니다.</p>
         <p><strong>80여 가지 이상의 신경계 및 근골격계 질환</strong> 치료 경험을 바탕으로, 단순한 증상 완화를 넘어 전문 마사지 테크닉과 다양한 재활 치료 기법을 통합하여 접근합니다.</p>
         <p>환자 한 분 한 분을 세밀하게 평가하여 통증과 기능 저하의 근본 원인을 찾고, 개인의 상태에 맞춘 <strong>근거 기반 맞춤형 치료 계획</strong>을 수립합니다.</p>
         <p class="bio-highlight"><strong>단순히 통증만 덜어드리는 것이 아니라, 움직임을 회복하고 기능을 개선해 지속 가능한 회복을 돕는 것이 저의 목표입니다.</strong></p>
@@ -248,7 +248,7 @@
         <li>고려대학교 물리치료학과 졸업</li>
         <li>대한민국 물리치료사 면허 취득</li>
         <li>캐나다 Oxford College RMT 우등(Honors) 졸업</li>
-        <li>캐나다 공인 등록 마사지 치료사(RMT)</li>
+        <li>캐나다 공인 마사지 치료사(RMT)</li>
       `,
       "team.lee.bio": `
         <p>이현호 선생님은 <strong>물리치료, 오스테오패스 도수치료, 그리고 현장 재활 경험</strong>을 고루 갖춘 전문 치료사입니다.</p>
@@ -257,7 +257,7 @@
         <p class="bio-highlight">풍부한 임상 지식과 섬세한 수기 치료를 통해 환자분들이 <strong>통증을 줄이고, 더 자유롭게 움직이며, 즐거운 일상으로 복귀하실 수 있도록 돕겠습니다.</strong></p>
       `,
       "team.ji.bio": `
-        <p>지윤정 선생님은 물리치료 보조(PTA) 경력을 겸비한 <strong>등록 마사지 치료사(RMT)</strong>로 통증 치료에 강점을 가지고 있습니다.</p>
+        <p>지윤정 선생님은 물리치료 보조(PTA) 경력을 겸비한 <strong>공인 마사지 치료사(RMT)</strong>로 통증 치료에 강점을 가지고 있습니다.</p>
         <p>광역 토론토(GTA) 내 여러 물리치료·재활 클리닉에서 다양한 환자를 돌보며 운동 프로그램과 가동성 회복 지원 경험을 쌓았으며, <strong>작업치료·물리치료 보조(OTA/PTA) 과정을 우등으로 졸업</strong>했습니다. 세심한 소통과 따뜻한 배려로 정성껏 치료합니다.</p>
       `,
       "team.kwon.bio": `

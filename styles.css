@@ -219,6 +219,14 @@ button {
   box-shadow: 0 4px 12px rgba(20, 77, 70, 0.25);
 }
 
+.brand-mark-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+}
+
 .brand-text {
   display: flex;
   flex-direction: column;
@@ -1595,6 +1603,11 @@ html[lang="ko"] .hours-list li.is-today span:first-child::after {
     height: 34px;
     font-size: 19px;
     border-radius: 10px;
+  }
+
+  .brand-mark-img {
+    width: 34px;
+    height: 34px;
   }
 
   .brand-title {

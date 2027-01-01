@@ -15,7 +15,6 @@
       "nav.treatments": "Treatments",
       "nav.team": "Our Team",
       "nav.about": "About Us",
-      "nav.reviews": "Reviews",
       "nav.clinics": "Clinics & Hours",
       "nav.contact": "Contact",
       "nav.book": "Book Now",
@@ -71,14 +70,6 @@
       "about.title": "About Us",
       "about.statLocations": "GTA Locations",
       "about.statTeam": "Integrated Care",
-      "reviews.eyebrow": "Verified Patient Testimonials",
-      "reviews.title": "Patient Reviews",
-      "reviews.subtitle": "Real feedback from our North York and Richmond Hill patients on Setmore & Google.",
-      "reviews.verifiedLabel": "Verified Setmore & Google Reviews",
-      "reviews.rhPill": "Richmond Hill · 5.0 ★ (63 Reviews)",
-      "reviews.nyPill": "North York · 5.0 ★ (9 Reviews)",
-      "reviews.viewNy": "Read All North York Reviews on Setmore ↗",
-      "reviews.viewRh": "Read All Richmond Hill Reviews on Setmore ↗",
       "clinics.eyebrow": "Visit Us",
       "clinics.title": "Our Clinics",
       "clinics.subtitle": "Two convenient locations in North York and Richmond Hill with complimentary parking.",
@@ -110,7 +101,6 @@
       "nav.treatments": "특수 치료",
       "nav.team": "치료사 소개",
       "nav.about": "클리닉 소개",
-      "nav.reviews": "환자 후기",
       "nav.clinics": "지점 및 영업시간",
       "nav.contact": "문의",
       "nav.book": "예약하기",
@@ -166,14 +156,6 @@
       "about.title": "클리닉 소개",
       "about.statLocations": "GTA 2개 지점",
       "about.statTeam": "RMT · 물리치료 · 오스테오 협진",
-      "reviews.eyebrow": "실제 방문 환자 후기",
-      "reviews.title": "환자 후기",
-      "reviews.subtitle": "노스욕과 리치몬드힐 지점을 방문해 주신 환자분들이 Setmore와 Google에 남겨주신 실제 후기입니다.",
-      "reviews.verifiedLabel": "Setmore · Google 실제 인증 후기",
-      "reviews.rhPill": "리치몬드힐 · 5.0 ★ (리뷰 63개)",
-      "reviews.nyPill": "노스욕 · 5.0 ★ (리뷰 9개)",
-      "reviews.viewNy": "노스욕 지점 전체 리뷰 보기 (Setmore) ↗",
-      "reviews.viewRh": "리치몬드힐 지점 전체 리뷰 보기 (Setmore) ↗",
       "clinics.eyebrow": "오시는 길",
       "clinics.title": "지점 및 영업시간",
       "clinics.subtitle": "노스욕과 리치몬드힐 2개 지점 모두 편리한 무료 주차가 가능합니다.",
@@ -245,56 +227,6 @@
         <p>Every treatment is thoughtfully tailored to each client’s unique condition, lifestyle, and goals. We look beyond temporary symptom relief to identify contributing factors and support your body’s natural healing process.</p>
         <p class="about-commitment"><strong>Our commitment is to provide professional, compassionate care that helps you move better, feel better, and live better.</strong></p>
       `,
-      "reviews.cards": `
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5 stars">★★★★★</span>
-            <span class="review-source">Setmore · Richmond Hill</span>
-          </div>
-          <p class="review-quote">“Kim is absolutely amazing! My mom was experiencing significant arm pain and had difficulty moving her arm through its normal range of motion... After just two sessions, my mom noticed a huge improvement! I was also struggling with pain in every joint of my fingers... the difference has been incredible. Highly recommend Kim to anyone looking for help with joint pain and mobility issues!”</p>
-          <div class="review-author"><strong>M</strong><span>Verified Patient</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5 stars">★★★★★</span>
-            <span class="review-source">Google · Setmore</span>
-          </div>
-          <p class="review-quote">“One of the best massages I’ve ever had! This is so much more than just a massage. The practitioner is highly experienced in rehabilitation therapy, so they really understand the body and know exactly what areas need attention. I love that they combine professional rehabilitation techniques with massage.”</p>
-          <div class="review-author"><strong>Sungmi AN</strong><span>Verified Patient</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5 stars">★★★★★</span>
-            <span class="review-source">Google · North York</span>
-          </div>
-          <p class="review-quote">“I had been struggling for days with sudden back pain and couldn’t even go to work. Kim-ssam fit me in early in the morning and treated me, and I was honestly amazed—my pain was significantly better after just one session. She truly has magic hands. Even more than that, her kindness made me feel healed not only physically, but emotionally as well.”</p>
-          <div class="review-author"><strong>M Kang</strong><span>Verified Patient</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5 stars">★★★★★</span>
-            <span class="review-source">Setmore · Richmond Hill</span>
-          </div>
-          <p class="review-quote">“Ms. Kim's treatments are really effective. I had extreme lower back pain and she had tools that helped loosen the tension and I felt much better. Thanks Ms Kim!!!”</p>
-          <div class="review-author"><strong>Doug</strong><span>Verified Patient</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5 stars">★★★★★</span>
-            <span class="review-source">Setmore · North York</span>
-          </div>
-          <p class="review-quote">“Kim is a great massage therapist. A friend recommended her because of her excellent service. Due to my workouts everyday, my body was very sore, and in Kim's hands, I always left her clinic feeling much better and relaxed. I highly recommend her service.”</p>
-          <div class="review-author"><strong>LEANDRA</strong><span>Verified Patient</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5 stars">★★★★★</span>
-            <span class="review-source">Setmore · Richmond Hill</span>
-          </div>
-          <p class="review-quote">“Sung Ae Kim, you are the BEST and most knowledgeable RMT I've ever met. You are so professional and awesome. I am very happy I found you! You are now my one and only RMT.”</p>
-          <div class="review-author"><strong>Arrhenius (Anthony) Alipio</strong><span>Verified Patient</span></div>
-        </article>
-      `,
     },
     ko: {
       "team.kim.bio": `
@@ -336,56 +268,6 @@
         <p><strong>K Healthcare Clinic (Kim’s Massage Therapy)</strong>는 건강과 회복을 위한 개인 맞춤형 통합 치료를 지향합니다. <strong>전문 도수·마사지 기법과 물리치료 원리를 결합</strong>하여 통증 완화, 스트레스 해소, 가동성 회복 및 전반적인 웰빙을 돕습니다.</p>
         <p>모든 치료는 환자분의 고유한 상태, 생활 습관, 회복 목표에 맞춰 세심하게 설계됩니다. 일시적인 증상 완화에 그치지 않고 통증의 근본 원인을 찾아 우리 몸의 자연 치유력을 회복하도록 돕습니다.</p>
         <p class="about-commitment"><strong>더 잘 움직이고, 더 편안하게 느끼고, 더 건강하게 살아가실 수 있도록 전문적이고 따뜻한 치료를 약속드립니다.</strong></p>
-      `,
-      "reviews.cards": `
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5점">★★★★★</span>
-            <span class="review-source">Setmore · 리치몬드힐</span>
-          </div>
-          <p class="review-quote">“스포츠 어깨 부상으로 김 원장님 도움을 엄청 받고 있습니다. 나이가 들수록 개인체조보다 한 단계 높은 스트레칭과 전문가의 도수 근육치료가 필요함을 느낍니다. 김 원장님 치료와 함께 어깨 통증이 현저히 낮아져서 가벼운 피클볼을 다시 시작해야 하겠습니다.”</p>
-          <div class="review-author"><strong>Peter</strong><span>인증 후기</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5점">★★★★★</span>
-            <span class="review-source">Google · Setmore</span>
-          </div>
-          <p class="review-quote">“정말 제대로 된 치료와 마사지를 받을 수 있는 곳입니다! 전문성과 실력이 정말 뛰어납니다. 단순히 마사지나 통증 완화에 그치는 것이 아니라, 불편한 부위의 원인을 정확히 파악하고 그에 맞는 효과적인 치료를 해주세요. 믿고 꾸준히 다닐 수 있는 정말 좋은 곳입니다!”</p>
-          <div class="review-author"><strong>Michelle sungmi AN</strong><span>인증 후기</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5점">★★★★★</span>
-            <span class="review-source">Setmore · 리치몬드힐</span>
-          </div>
-          <p class="review-quote">“어릴 때부터 척추측만 때문에 한국에서도 도수치료 전전하고 캐나다에서도 카이로나 RMT 여러 번 받아봤는데 최고 능력자이십니다... 너무 감사합니다...ㅠ”</p>
-          <div class="review-author"><strong>앨리슨</strong><span>인증 후기</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5점">★★★★★</span>
-            <span class="review-source">Setmore · 리치몬드힐</span>
-          </div>
-          <p class="review-quote">“오십견으로 고생할 때 너무 큰 도움이 되었고, 나의 소개로 많은 친구들이 선생님께 도움을 받았다. 모두 만족하고 다시 또 Kim 선생님께 방문할 것이다.”</p>
-          <div class="review-author"><strong>Amy</strong><span>인증 후기</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5점">★★★★★</span>
-            <span class="review-source">Setmore · 리치몬드힐</span>
-          </div>
-          <p class="review-quote">“원장님 몸도 아끼지 않으시고 치료해주시니 감동입니다. 또한 집에서도 가능한 운동도 알려주셔서 빠른 회복에 도움됩니다.”</p>
-          <div class="review-author"><strong>Grace Lee</strong><span>인증 후기</span></div>
-        </article>
-        <article class="review-card">
-          <div class="review-top">
-            <span class="review-stars" aria-label="5점">★★★★★</span>
-            <span class="review-source">Setmore · 리치몬드힐</span>
-          </div>
-          <p class="review-quote">“그동안 골치였던 통증이 갑자기 사라지는 기적 같은 일이 생겼다. 정확하게 통증의 원인이 되는 부분을 짚어주었다. 매우 만족스럽다.”</p>
-          <div class="review-author"><strong>Youngae Baik</strong><span>인증 후기</span></div>
-        </article>
       `,
     },
   };
